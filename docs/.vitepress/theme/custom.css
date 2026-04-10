@@ -1,0 +1,20 @@
+:root {
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "SF Pro Display", "Helvetica Neue", "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", system-ui, "Segoe UI", Roboto, "Noto Sans", Arial,
+    sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  --vp-font-family-mono: ui-monospace, "SF Mono", Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+
+body {
+  font-family: var(--vp-font-family-base);
+}
+
+code,
+pre,
+kbd,
+samp {
+  font-family: var(--vp-font-family-mono);
+}
+
